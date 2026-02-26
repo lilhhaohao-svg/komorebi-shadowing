@@ -1,0 +1,7 @@
+{
+  "name": "Komorebi Shadowing",
+  "description": "A Japanese news shadowing practice app with AI-powered linguistic analysis, vocabulary notebooks, and grammar drills.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
